@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "cross-env NODE_ENV=\"development\" pm2 start index.js",
-    "start-prd": "cross-env pm2 start index.js",
+    "start": "node init && cross-env NODE_ENV=\"development\" pm2 start index.js",
+    "start-prd": "node init && cross-env pm2 start index.js",
     "stop": "/var/www/html/data-paraluni-localhost/node_modules/pm2/bin/pm2 stop /var/www/html/data-paraluni-localhost/index.js",
     "tmpStart": "cross-env NODE_ENV=\"development\" /var/www/html/data-paraluni-localhost/node_modules/pm2/bin/pm2 start /var/www/html/data-paraluni-localhost/index.js -l ./index_log.log"
   },
